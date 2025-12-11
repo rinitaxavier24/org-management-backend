@@ -1,0 +1,11 @@
+org-management-backend/
+├─ app/
+│  ├─ main.py
+│  ├─ auth.py
+│  ├─ schemas.py
+│  ├─ utils.py
+│  ├─ models.py
+│  ├─ config.py
+│  ├─ database.py
+├─ requirements.txt
+└─ README.md
